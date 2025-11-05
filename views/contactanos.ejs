@@ -1,0 +1,35 @@
+<%- include("templates/header", {titulo:"Contáctanos"}) %>
+
+<form action="/contactanos" id="formulario" method="POST">
+  <label>Nombre</label>
+  <input class="form-control mb-3" type="text" name="nombre" id="nombre" placeholder="Nombre">
+  
+  <label>Edad</label>
+  <input class="form-control mb-3" type="text" name="edad" id="edad" placeholder="Edad">
+
+  <button type="submit" class="btn btn-primary">Enviar datos</button>
+</form>
+
+<h4>Ingresa tus datos:</h4>
+      <div class="row">
+  <div class="col">
+    <input type="text" class="form-control" placeholder="Nombre" aria-label="First name">
+  </div>
+  <div class="col">
+    <input type="text" class="form-control" placeholder="Apellidos" aria-label="Last name">
+  </div>
+</div>
+  <label for="formGroupExampleInput" class="form-label">Correo: </label>
+  <input type="text" class="form-control" id="formGroupExampleInput" placeholder="fulanito@gmail.com">
+</div>
+<div class="mb-3">
+  <label for="formGroupExampleInput2" class="form-label">Número de telefono: </label>
+  <input type="text" class="form-control" id="formGroupExampleInput2" placeholder="4271960899">
+</div>
+<div class="input-group mb-3">
+
+  </div>
+</div>
+
+    
+<%- include("templates/footer") %>

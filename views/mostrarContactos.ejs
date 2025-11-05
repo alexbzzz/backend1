@@ -1,0 +1,19 @@
+<%- include("templates/header.ejs",{titulo:"Mostrar contactos"}) %>
+<table>
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+        </tr>
+    </thead>
+    <tbody>
+        <% contactosMongo.forEach(contacto=> {%>
+            <tr>
+                <td><%= contacto.nombre %></td>
+                <td><%= contacto.edad %></td>
+            </tr>
+        <% }) %> 
+    </tbody>
+</table>
+
+<%- include("templates/footer.ejs") %>
